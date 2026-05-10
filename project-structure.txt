@@ -1,0 +1,12 @@
+﻿Project Structure
+=================
+Generated: 2026-05-10 11:39:23
+
+.
+|-- .env
+|-- .gitignore
+|-- package.json
+|-- package-lock.json
+|-- project-structure.txt
+|-- server.js
+-- tree.ps1
